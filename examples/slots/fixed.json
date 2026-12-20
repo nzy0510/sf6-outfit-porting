@@ -1,0 +1,5 @@
+{
+  "mesh": ["Skin", "Boot", "Cloth"],
+  "mdf": ["Cloth", "Boot", "Skin"],
+  "lods": [[0, 2], [2]]
+}
