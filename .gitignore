@@ -1,0 +1,27 @@
+# Keep game files, exports and Blender backups out of example commits.
+__pycache__/
+*.pyc
+*.blend[0-9]*
+*.blend
+*.blend@
+*.zip
+*.rar
+*.7z
+*.pak
+*.mesh.*
+*.mdf2.*
+*.tex.*
+*.chain.*
+*.user.*
+*.scn.*
+*.pfb.*
+*.dds
+*.fbx
+*.uasset
+natives/
+private/
+build/
+.DS_Store
+Thumbs.db
+# The only distributed scene is generated from primitives in this repository.
+!examples/seam-lab/seam-lab.blend
